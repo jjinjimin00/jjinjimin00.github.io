@@ -1,0 +1,9 @@
+# 인터넷에 올리는 건 사이트 파일만이에요. 나머지(내 자료·이력서·양식.md·CLAUDE.md·도구·백업)는 절대 안 올라가요.
+/*
+!/index.html
+!/stage.html
+!/brand.html
+!/assets/
+!/.gitignore
+!/.nojekyll
+.DS_Store
