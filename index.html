@@ -278,7 +278,7 @@ details .mini-h{margin:0}
 .wk-photos{grid-template-columns:repeat(2,1fr);gap:16px}
 .track.wide .item{flex:0 0 clamp(280px,44vw,540px)}.track.wide .item img{aspect-ratio:1.415;object-fit:cover}
 .follow-bar{margin-bottom:24px}
-.fb-stats{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border:1px solid var(--rule);border-radius:14px}
+.fb-stats{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:#fff;border:1px solid var(--rule);border-radius:14px}
 .fb-stats li{padding:22px 0;text-align:center}
 .fb-stats li+li{border-left:1px solid var(--line)}
 .fb-stats b{display:block;font:800 28px/1 var(--ko);letter-spacing:-.03em}
@@ -422,7 +422,7 @@ details .mini-h{margin:0}
 @media (max-width:900px){.wk-grid{grid-template-columns:1fr}.wk .site-col li{grid-template-columns:1fr;gap:2px}}
 @media (max-width:600px){.wk-photos{grid-template-columns:1fr}}
 @media (max-width:760px){
-  .fb-stats{grid-template-columns:1fr;padding:6px 20px}
+  .fb-stats{grid-auto-flow:row;grid-template-columns:1fr;padding:6px 20px}
   .fb-stats li{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:baseline;padding:15px 0;text-align:left}
   .fb-stats li+li{border-left:0;border-top:1px solid var(--line)}
   .fb-stats b{font-size:22px}
