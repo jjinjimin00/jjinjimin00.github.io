@@ -465,6 +465,16 @@ details .mini-h{margin:0}
 .film .pv,.film .nx,.film .count{display:none}.film.gal .pv,.film.gal .nx,.film.gal .count{display:block}
 @media (max-width:1000px){#p-character .chars{grid-template-columns:repeat(2,1fr)}#reels.reels{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:600px){.mrow{flex-direction:column}.mrow .item{flex:none;width:100%}#p-character .chars{grid-template-columns:1fr}#reels.reels{gap:6px}}
+/* 제나벨 브랜드 필름 기획안(노션) 링크 카드 */
+.film-link{position:relative;display:block;margin-top:20px;overflow:hidden;border-radius:14px;aspect-ratio:16/9;background:var(--ink);color:#fff;text-decoration:none}
+.film-link img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.film-link:hover img{transform:scale(1.02)}
+.film-link:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.fl-info{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:80px 28px 26px;background:linear-gradient(transparent,rgba(10,12,20,.8))}
+.fl-info small{display:block;font:600 12px var(--ui);letter-spacing:.06em;margin-bottom:8px}
+.fl-info b{font:800 32px/1.1 var(--ko);letter-spacing:-.03em}
+.fl-info em{flex:none;font:600 14px var(--ko);color:var(--ink);background:#fff;padding:10px 16px;border-radius:999px}
+@media (max-width:600px){.film-link{margin-top:10px;aspect-ratio:4/3}.fl-info{padding:60px 14px 14px;gap:10px}.fl-info small{font-size:10px;margin-bottom:5px}.fl-info b{font-size:20px}.fl-info em{font-size:11px;padding:7px 11px}}
 </style>
 <script>
 /* 사진이 없을 때 회색 칸으로 대신 보여 주기 */
@@ -586,6 +596,10 @@ document.addEventListener('error', e => {
       <p class="fb-cap">2026.12 기준</p>
     </div>
     <div class="reels" id="reels"></div>
+    <a class="film-link" href="https://app.notion.com/p/43ed8907b52981c08e51e2fad7181a2d" target="_blank" rel="noopener">
+      <img src="assets/film/genabelle_cut14.webp" alt="물 위에 연어와 제나벨 제품이 떠 있는 브랜드 필름 마지막 장면" loading="lazy">
+      <span class="fl-info"><span><small>Brand Film · 기획안</small><b>이백 번째 스무 살</b></span><em>노션에서 보기 ↗</em></span>
+    </a>
   </div>
   </div>
 </section>
